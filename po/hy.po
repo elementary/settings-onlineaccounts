@@ -3,59 +3,59 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-05-10 16:57+0000\n"
-"PO-Revision-Date: 2019-10-16 20:23+0000\n"
-"Last-Translator: Daniel Foré <daniel@elementary.io>\n"
-"Language-Team: Armenian <https://l10n.elementary.io/projects/switchboard/"
-"switchboard-plug-onlineaccounts/hy/>\n"
+"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
+"onlineaccounts/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 3.7.1\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-01-06 06:13+0000\n"
 
 #: src/Dialogs/CaldavDialog.vala:47
 msgid "Server URL"
-msgstr ""
+msgstr "Սերվերի URL"
 
 #: src/Dialogs/CaldavDialog.vala:51
 msgid "Invalid URL"
-msgstr ""
+msgstr "Անվավեր URL"
 
 #: src/Dialogs/CaldavDialog.vala:57
 msgid "User Name"
-msgstr ""
+msgstr "Օգտանուն"
 
 #: src/Dialogs/CaldavDialog.vala:67 src/Dialogs/Imap/ImapLoginPage.vala:73
 msgid "Password"
-msgstr ""
+msgstr "Գաղտնաբառ"
 
 #: src/Dialogs/CaldavDialog.vala:71 src/Dialogs/Imap/ImapLoginPage.vala:87
 msgid "Cancel"
-msgstr "Չեղյալ համարել"
+msgstr "Չեղարկել"
 
 #: src/Dialogs/CaldavDialog.vala:73 src/Dialogs/CaldavDialog.vala:99
 #: src/Dialogs/Imap/ImapDialog.vala:219 src/Dialogs/Imap/ImapLoginPage.vala:117
 msgid "Log In"
-msgstr ""
+msgstr "Մուտք գործել"
 
 #: src/Dialogs/CaldavDialog.vala:106 src/Dialogs/Imap/ImapLoginPage.vala:82
 msgid "Account Display Name"
-msgstr ""
+msgstr "Հաշվի ցուցադրվող անուն"
 
 #: src/Dialogs/CaldavDialog.vala:108 src/Dialogs/Imap/ImapLoginPage.vala:84
 msgid "Pick a name like “Work” or “Personal” for the account."
-msgstr ""
+msgstr "Ընտրեք հաշվի անուն, օրինակ՝ «Աշխատանք» կամ «Անձնական»։"
 
 #: src/Dialogs/CaldavDialog.vala:131 src/Dialogs/Imap/ImapDialog.vala:217
 #: src/Widgets/FinalizePage.vala:74
 msgid "Back"
-msgstr ""
+msgstr "Հետ"
 
 #: src/Dialogs/CaldavDialog.vala:133
 msgid "Save"
-msgstr ""
+msgstr "Պահպանել"
 
 #: src/Dialogs/CaldavDialog.vala:151 src/Dialogs/CaldavDialog.vala:252
 #: src/Plug.vala:79
@@ -64,39 +64,39 @@ msgstr "Օրացույցներ"
 
 #: src/Dialogs/CaldavDialog.vala:254 src/Dialogs/CaldavDialog.vala:262
 msgid "Task Lists"
-msgstr ""
+msgstr "Առաջադրանքների ցանկեր"
 
 #: src/Dialogs/CaldavDialog.vala:296
 msgid "Finding available calendars and tasks…"
-msgstr ""
+msgstr "Որոնվում են հասանելի օրացույցներն ու առաջադրանքները…"
 
 #: src/Dialogs/CaldavDialog.vala:355
 msgid "Could not fetch calendars"
-msgstr ""
+msgstr "Չհաջողվեց ստանալ օրացույցները"
 
 #: src/Dialogs/CaldavDialog.vala:452
 msgid "The data provided does not seem to reflect a valid CalDAV account."
-msgstr ""
+msgstr "Տրամադրված տվյալները կարծես չեն համապատասխանում վավեր CalDAV հաշվի։"
 
 #: src/Dialogs/Imap/ImapDialog.vala:53 src/Dialogs/Imap/ImapDialog.vala:133
 msgid "Username:"
-msgstr ""
+msgstr "Օգտանուն՝"
 
 #: src/Dialogs/Imap/ImapDialog.vala:58 src/Dialogs/Imap/ImapDialog.vala:144
 msgid "Password:"
-msgstr ""
+msgstr "Գաղտնաբառ՝"
 
 #: src/Dialogs/Imap/ImapDialog.vala:67 src/Dialogs/Imap/ImapDialog.vala:167
 msgid "Server URL:"
-msgstr ""
+msgstr "Սերվերի URL՝"
 
 #: src/Dialogs/Imap/ImapDialog.vala:80 src/Dialogs/Imap/ImapDialog.vala:176
 msgid "Port:"
-msgstr ""
+msgstr "Պորտ՝"
 
 #: src/Dialogs/Imap/ImapDialog.vala:85
 msgid "Refresh Interval in Minutes:"
-msgstr ""
+msgstr "Թարմացման միջակայքը (րոպեներով)՝"
 
 #. The IDs need to correspond to Camel.NetworkSecurityMethod enum:
 #: src/Dialogs/Imap/ImapDialog.vala:94 src/Dialogs/Imap/ImapDialog.vala:185
@@ -105,141 +105,131 @@ msgstr "Ոչ մեկը"
 
 #: src/Dialogs/Imap/ImapDialog.vala:99 src/Dialogs/Imap/ImapDialog.vala:190
 msgid "Encryption:"
-msgstr ""
+msgstr "Գաղտնագրում՝"
 
 #: src/Dialogs/Imap/ImapDialog.vala:120
 msgid "Use IMAP Credentials"
-msgstr ""
+msgstr "Օգտագործել IMAP-ի մուտքի տվյալները"
 
 #: src/Dialogs/Imap/ImapDialog.vala:124
 msgid "No authentication required"
-msgstr ""
+msgstr "Նույնականացում չի պահանջվում"
 
 #: src/Dialogs/Imap/ImapDialog.vala:239
 msgid "Credentials"
-msgstr ""
+msgstr "Մուտքի տվյալներ"
 
 #: src/Dialogs/Imap/ImapDialog.vala:373
 msgid "The data provided does not seem to reflect a valid mail account."
-msgstr ""
+msgstr "Տրամադրված տվյալները կարծես չեն համապատասխանում վավեր փոստային հաշվի։"
 
 #: src/Dialogs/Imap/ImapDialog.vala:614
-#, fuzzy
-#| msgid "Please enter your credentials…"
 msgid "Could not log in. Please verify your credentials."
-msgstr "Խնդրում ենք մուտքագրել Ձեր հավատարմագրերը..."
+msgstr "Չհաջողվեց մուտք գործել։ Խնդրում ենք ստուգել Ձեր մուտքի տվյալները։"
 
 #: src/Dialogs/Imap/ImapDialog.vala:628
 #, c-format
 msgid "IMAP verification failed: %s"
-msgstr ""
+msgstr "IMAP-ի ստուգումը ձախողվեց՝ %s"
 
 #: src/Dialogs/Imap/ImapLoginPage.vala:53
 msgid "Real Name"
-msgstr ""
+msgstr "Իրական անուն"
 
 #: src/Dialogs/Imap/ImapLoginPage.vala:63
 msgid "Email"
-msgstr ""
+msgstr "Էլ. փոստ"
 
 #: src/Dialogs/Imap/ImapLoginPage.vala:89
 msgid "Next"
-msgstr ""
+msgstr "Հաջորդը"
 
 #: src/MainView.vala:27 src/Plug.vala:30
 msgid "Online Accounts"
-msgstr ""
+msgstr "Առցանց հաշիվներ"
 
 #: src/MainView.vala:36
 msgid "Connect Your Online Accounts"
-msgstr ""
+msgstr "Միացրեք Ձեր առցանց հաշիվները"
 
 #: src/MainView.vala:37
 msgid "Connect online accounts by clicking the icon in the toolbar below."
-msgstr ""
+msgstr "Միացրեք առցանց հաշիվները՝ սեղմելով ներքևի գործիքագոտու պատկերակը։"
 
 #: src/MainView.vala:53 src/Plug.vala:78
 msgid "CalDAV"
-msgstr ""
+msgstr "CalDAV"
 
 #: src/MainView.vala:54
-#, fuzzy
-#| msgid "Calendars"
 msgid "Calendars and Tasks"
-msgstr "Օրացույցներ"
+msgstr "Օրացույցներ և առաջադրանքներ"
 
 #: src/MainView.vala:59 src/Plug.vala:80
 msgid "IMAP"
-msgstr ""
+msgstr "IMAP"
 
 #: src/MainView.vala:60 src/Plug.vala:81
 msgid "Mail"
-msgstr ""
+msgstr "Փոստ"
 
 #: src/MainView.vala:76
-#, fuzzy
-#| msgid "Add a new account…"
 msgid "Add Account…"
-msgstr "Ացելացնել նոր օգտատեր"
+msgstr "Ավելացնել հաշիվ…"
 
 #: src/MainView.vala:145
 msgid "Remove this account"
-msgstr ""
+msgstr "Հեռացնել այս հաշիվը"
 
 #: src/MainView.vala:158
 msgid "Edit this account"
-msgstr ""
+msgstr "Խմբագրել այս հաշիվը"
 
 #: src/MainView.vala:183
 #, c-format
 msgid "Remove “%s” from this device"
-msgstr ""
+msgstr "Հեռացնել «%s»-ն այս սարքից"
 
 #: src/MainView.vala:184
 msgid ""
 "This account will be removed and no longer appear in any apps on this device."
-msgstr ""
+msgstr "Այս հաշիվը կհեռացվի և այլևս չի երևա այս սարքի որևէ հավելվածում։"
 
 #: src/MainView.vala:192
-#, fuzzy
-#| msgid "Add a new account…"
 msgid "Remove Account"
-msgstr "Ացելացնել նոր օգտատեր"
+msgstr "Հեռացնել հաշիվը"
 
 #: src/MainView.vala:218 src/MainView.vala:246
 msgid "Edit account failed"
-msgstr ""
+msgstr "Հաշվի խմբագրումը ձախողվեց"
 
 #: src/MainView.vala:219 src/MainView.vala:247
 #, c-format
 msgid "There was an unexpected error while reading the configuration of '%s'."
-msgstr ""
+msgstr "«%s»-ի կազմաձևումը կարդալիս առաջացավ անսպասելի սխալ։"
 
 #: src/Plug.vala:31
 msgid "Manage online accounts and connected applications"
-msgstr ""
+msgstr "Կառավարել առցանց հաշիվներն և միացված հավելվածները"
 
 #: src/Widgets/FinalizePage.vala:76
 msgid "Close"
-msgstr ""
+msgstr "Փակել"
 
 #: src/Widgets/FinalizePage.vala:94
 msgid "Setting up the account…"
-msgstr ""
+msgstr "Հաշիվը կարգավորվում է…"
 
 #: src/Widgets/FinalizePage.vala:122
 msgid "Ready to go"
-msgstr ""
+msgstr "Ամեն ինչ պատրաստ է"
 
 #: src/Widgets/FinalizePage.vala:123
-#, fuzzy
-#| msgid "Account '%s' Removed."
 msgid "Account saved"
-msgstr "'%s' Օգտատերը հեռացված է"
+msgstr "Հաշիվը պահպանվեց"
 
 #: src/Widgets/FinalizePage.vala:137
 msgid "Could not save the account"
-msgstr ""
+msgstr "Չհաջողվեց պահպանել հաշիվը"
 
 #~ msgid "Watch your newsfeed"
 #~ msgstr "Դիտել լրահոսը"
