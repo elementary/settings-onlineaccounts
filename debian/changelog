@@ -2,7 +2,7 @@ io.elementary.settings.onlineaccounts (8.0.2) noble; urgency=medium
 
   * Release 8.0.2 (#308)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 27 May 2025 20:35:01 +0000
+ -- elementary <builds@elementary.io>  Tue, 27 May 2025 20:35:01 +0000
 
 io.elementary.settings.onlineaccounts (8.0.1) noble; urgency=medium
 
@@ -34,7 +34,7 @@ io.elementary.settings.onlineaccounts (6.5.1) focal; urgency=medium
   * Update translation files
   * Update translation template
 
- -- elementary, Inc. <builds@elementary.io>  Fri, 21 Oct 2022 22:09:13 +0000
+ -- elementary <builds@elementary.io>  Fri, 21 Oct 2022 22:09:13 +0000
 
 io.elementary.settings.onlineaccounts (6.5.0) focal; urgency=medium
 
@@ -42,7 +42,7 @@ io.elementary.settings.onlineaccounts (6.5.0) focal; urgency=medium
   * Update translation template
   * CalDAV: Offline support for newly configured accounts (#241)
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 16 May 2022 19:22:31 +0000
+ -- elementary <builds@elementary.io>  Mon, 16 May 2022 19:22:31 +0000
 
 io.elementary.settings.onlineaccounts (6.4.0) focal; urgency=medium
 
@@ -51,7 +51,7 @@ io.elementary.settings.onlineaccounts (6.4.0) focal; urgency=medium
   * Update translation template
   * ImapDialog: add fetch interval setting (#238)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 06 Apr 2022 18:37:56 +0000
+ -- elementary <builds@elementary.io>  Wed, 06 Apr 2022 18:37:56 +0000
 
 io.elementary.settings.onlineaccounts (6.3.0) focal; urgency=medium
 
@@ -60,7 +60,7 @@ io.elementary.settings.onlineaccounts (6.3.0) focal; urgency=medium
   * Update translation template
   * New feature: Editing a CalDAV account (#216)
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 13 Dec 2021 22:24:23 +0000
+ -- elementary <builds@elementary.io>  Mon, 13 Dec 2021 22:24:23 +0000
 
 io.elementary.settings.onlineaccounts (6.2.2) focal; urgency=medium
 
@@ -69,7 +69,7 @@ io.elementary.settings.onlineaccounts (6.2.2) focal; urgency=medium
   * Update translation template
   * ImapDialog: Set dialog type_hint to fix parenting (#233)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 24 Nov 2021 23:57:51 +0000
+ -- elementary <builds@elementary.io>  Wed, 24 Nov 2021 23:57:51 +0000
 
 io.elementary.settings.onlineaccounts (6.2.1) focal; urgency=medium
 
@@ -85,7 +85,7 @@ io.elementary.settings.onlineaccounts (6.2.1) focal; urgency=medium
   * ImapDialog: set can/has/activates default (#221)
   * Fixes #210: Close dialog on ESC key release (#219)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 28 Sep 2021 19:28:15 +0000
+ -- elementary <builds@elementary.io>  Tue, 28 Sep 2021 19:28:15 +0000
 
 io.elementary.settings.onlineaccounts (6.2.0) focal; urgency=medium
 
@@ -97,7 +97,7 @@ io.elementary.settings.onlineaccounts (6.2.0) focal; urgency=medium
   * Add VAPI file for camel-1.2 (#202)
   * l10n: Correctly setup the locales (#205)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 26 Aug 2021 20:40:56 +0000
+ -- elementary <builds@elementary.io>  Thu, 26 Aug 2021 20:40:56 +0000
 
 io.elementary.settings.onlineaccounts (6.1.0) focal; urgency=medium
 
