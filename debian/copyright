@@ -1,7 +1,7 @@
 This work was packaged for Debian by:
 Upstream-Name: io.elementary.settings.onlineaccounts
 Upstream-Contact: Corentin Noël <tintou@mailoo.org>
-Source: https://github.com/elementary/switchboard-plug-onlineaccounts
+Source: https://github.com/elementary/settings-onlineaccounts
 
 Files: *
 Copyright: 2020-2021 elementary, Inc. (https://elementary.io)
